@@ -21,6 +21,7 @@ use Symfony\Bridge\Monolog\Handler\ConsoleHandler;
 use function DI\autowire;
 
 $containerBuilder = new ContainerBuilder();
+$containerBuilder->useAttributes(true);
 
 /*
  *
