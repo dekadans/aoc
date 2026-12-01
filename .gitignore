@@ -5,3 +5,4 @@ __pycache__
 vendor
 **/inputs/*.txt
 **/outputs/**
+**/.env
